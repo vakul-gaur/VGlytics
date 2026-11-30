@@ -31,7 +31,6 @@ const Navbar = () => {
   return (
     <header className={`v-nav-root ${scrolled ? "v-nav-scrolled" : ""}`}>
       <div className="v-nav-container">
-
         <Link
           to="/"
           className="v-nav-brand"
@@ -54,7 +53,8 @@ const Navbar = () => {
               {link.label}
             </a>
           ))}
- 
+        </nav>
+
         <div className="v-nav-actions">
           <Link to="/demo" className="v-nav-cta">
             <span>Try Demo</span>
