@@ -1,0 +1,1322 @@
+{
+  "af503f66": {
+    "file_id": "af503f66",
+    "filename": "sales_data.csv",
+    "chars": 889,
+    "chunks": 1,
+    "rows": 15,
+    "summary": {
+      "headline": "Data from sales_data.csv loaded successfully",
+      "key_metrics": [
+        {
+          "label": "Records",
+          "value": "16",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Upload complete. Ask questions to discover insights.",
+      "risk": "Insufficient data for automated risk analysis.",
+      "suggested_questions": [
+        "What are the key trends in this data?",
+        "Which category has the highest value?",
+        "What is the overall performance summary?"
+      ]
+    },
+    "charts": []
+  },
+  "594720d7": {
+    "file_id": "594720d7",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 110195,
+    "chunks": 9,
+    "rows": 1000,
+    "summary": {
+      "headline": "Data from Sales-Export_2019-2020.csv loaded successfully",
+      "key_metrics": [
+        {
+          "label": "Records",
+          "value": "1001",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Upload complete. Ask questions to discover insights.",
+      "risk": "Insufficient data for automated risk analysis.",
+      "suggested_questions": [
+        "What are the key trends in this data?",
+        "Which category has the highest value?",
+        "What is the overall performance summary?"
+      ]
+    },
+    "charts": []
+  },
+  "6db6ed89": {
+    "file_id": "6db6ed89",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 110195,
+    "chunks": 9,
+    "rows": 1000,
+    "summary": {
+      "headline": "Data from Sales-Export_2019-2020.csv loaded successfully",
+      "key_metrics": [
+        {
+          "label": "Records",
+          "value": "1001",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Upload complete. Ask questions to discover insights.",
+      "risk": "Insufficient data for automated risk analysis.",
+      "suggested_questions": [
+        "What are the key trends in this data?",
+        "Which category has the highest value?",
+        "What is the overall performance summary?"
+      ]
+    },
+    "charts": []
+  },
+  "34088faa": {
+    "file_id": "34088faa",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 110195,
+    "chunks": 9,
+    "rows": 1000,
+    "summary": {
+      "headline": "Data from Sales-Export_2019-2020.csv loaded successfully",
+      "key_metrics": [
+        {
+          "label": "Records",
+          "value": "1001",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Upload complete. Ask questions to discover insights.",
+      "risk": "Insufficient data for automated risk analysis.",
+      "suggested_questions": [
+        "What are the key trends in this data?",
+        "Which category has the highest value?",
+        "What is the overall performance summary?"
+      ]
+    },
+    "charts": []
+  },
+  "9312e48f": {
+    "file_id": "9312e48f",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "summary": {
+      "headline": "Data from Sales-Export_2019-2020.csv loaded successfully",
+      "key_metrics": [
+        {
+          "label": "Records",
+          "value": "1001",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Upload complete. Ask questions to discover insights.",
+      "risk": "Insufficient data for automated risk analysis.",
+      "suggested_questions": [
+        "What are the key trends in this data?",
+        "Which category has the highest value?",
+        "What is the overall performance summary?"
+      ]
+    },
+    "charts": []
+  },
+  "dea3280a": {
+    "file_id": "dea3280a",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "summary": {
+      "headline": "Data from Sales-Export_2019-2020.csv loaded successfully",
+      "key_metrics": [
+        {
+          "label": "Records",
+          "value": "1001",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Upload complete. Ask questions to discover insights.",
+      "risk": "Insufficient data for automated risk analysis.",
+      "suggested_questions": [
+        "What are the key trends in this data?",
+        "Which category has the highest value?",
+        "What is the overall performance summary?"
+      ]
+    },
+    "charts": []
+  },
+  "8b73d5f3": {
+    "file_id": "8b73d5f3",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "summary": {
+      "headline": "Data from Sales-Export_2019-2020.csv loaded successfully",
+      "key_metrics": [
+        {
+          "label": "Records",
+          "value": "1001",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Upload complete. Ask questions to discover insights.",
+      "risk": "Insufficient data for automated risk analysis.",
+      "suggested_questions": [
+        "What are the key trends in this data?",
+        "Which category has the highest value?",
+        "What is the overall performance summary?"
+      ]
+    },
+    "charts": []
+  },
+  "05bc2b85": {
+    "file_id": "05bc2b85",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "summary": {
+      "headline": "Sales transactions span multiple European countries across various product categories and device types between 2019 and 2020.",
+      "key_metrics": [
+        {
+          "label": "Total Transactions",
+          "value": "95",
+          "trend": "neutral"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "9",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "9",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Portugal represents the highest frequency of recorded orders in the dataset compared to other countries.",
+      "risk": "The dataset format contains ambiguous number formatting and potential column shifting within specific rows.",
+      "suggested_questions": [
+        "What is the total revenue generated across all recorded transactions?",
+        "Which product category yields the highest profit margin?",
+        "How do sales volumes compare between 2019 and 2020?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Device Type Distribution",
+        "labels": [
+          "Mobile",
+          "PC",
+          "Tablet",
+          "Winny Agnolo"
+        ],
+        "values": [
+          26.0,
+          61.0,
+          15.0,
+          6.0
+        ],
+        "color": "6366f1"
+      },
+      {
+        "type": "bar",
+        "title": "Product Category Count",
+        "labels": [
+          "Books",
+          "Games",
+          "Clothing",
+          "Beauty",
+          "Appliances",
+          "Accessories",
+          "Smartphones",
+          "Outdoors",
+          "Electronics",
+          "Other"
+        ],
+        "values": [
+          9.0,
+          11.0,
+          14.0,
+          11.0,
+          11.0,
+          3.0,
+          11.0,
+          3.0,
+          9.0,
+          2.0
+        ],
+        "color": "3b82f6"
+      }
+    ]
+  },
+  "b4a99862": {
+    "file_id": "b4a99862",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "summary": {
+      "headline": "Dataset records cross-border sales transactions spanning multiple European countries and product categories over 2019 and 2020.",
+      "key_metrics": [
+        {
+          "label": "Total Records",
+          "value": "95",
+          "trend": "neutral"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "9",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "10",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Portugal represents the highest frequency of recorded transactions in the dataset, managed predominantly by Celine Tumasian.",
+      "risk": "Data formatting inconsistencies in numeric fields (order values containing multiple commas) require rigorous data cleaning before financial analysis.",
+      "suggested_questions": [
+        "What is the total revenue generated by country across both years?",
+        "Which product category yields the highest profit margins?",
+        "How does sales performance vary between sales representatives?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Device Type Distribution",
+        "labels": [
+          "Mobile",
+          "PC",
+          "Tablet",
+          "Winny Agnolo"
+        ],
+        "values": [
+          34.0,
+          69.0,
+          14.0,
+          1.0
+        ],
+        "color": "6366f1"
+      },
+      {
+        "type": "bar",
+        "title": "Product Categories",
+        "labels": [
+          "Books",
+          "Games",
+          "Clothing",
+          "Beauty",
+          "Appliances",
+          "Accessories",
+          "Smartphones",
+          "Outdoors",
+          "Electronics",
+          "Other"
+        ],
+        "values": [
+          10.0,
+          11.0,
+          14.0,
+          11.0,
+          12.0,
+          4.0,
+          13.0,
+          3.0,
+          9.0,
+          2.0
+        ],
+        "color": "10b981"
+      }
+    ]
+  },
+  "860a4a0c": {
+    "file_id": "860a4a0c",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "summary": {
+      "headline": "Analysis of multi-country sales data spanning 2019 to 2020 across diverse product categories and sales representatives.",
+      "key_metrics": [
+        {
+          "label": "Total Records",
+          "value": "99",
+          "trend": "neutral"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "10",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "9",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Sales transactions are distributed across multiple European countries such as Portugal, Sweden, France, and the UK, with varying order values and product categories.",
+      "risk": "Potential data formatting inconsistencies with comma-separated values in financial metrics requiring standardization.",
+      "suggested_questions": [
+        "What is the total revenue generated per country?",
+        "Which product category yields the highest profit margin?",
+        "How do sales volumes compare between 2019 and 2020?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Device Type Distribution",
+        "labels": [
+          "Mobile",
+          "PC",
+          "Tablet",
+          "Winny Agnolo"
+        ],
+        "values": [
+          26.0,
+          60.0,
+          16.0,
+          4.0
+        ],
+        "color": "6366f1"
+      },
+      {
+        "type": "bar",
+        "title": "Product Categories",
+        "labels": [
+          "Books",
+          "Games",
+          "Clothing",
+          "Beauty",
+          "Appliances",
+          "Accessories",
+          "Smartphones",
+          "Outdoors",
+          "Electronics",
+          "Other"
+        ],
+        "values": [
+          9.0,
+          10.0,
+          15.0,
+          11.0,
+          11.0,
+          3.0,
+          11.0,
+          2.0,
+          7.0,
+          2.0
+        ],
+        "color": "10b981"
+      }
+    ]
+  },
+  "d05f285e": {
+    "file_id": "d05f285e",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "summary": {
+      "headline": "Analysis of multinational sales data across various product categories, device types, and sales representatives for 2019 and 2020.",
+      "key_metrics": [
+        {
+          "label": "Total Records",
+          "value": "99",
+          "trend": "neutral"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "9",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "9",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Portugal represents the highest concentration of transactions in the dataset, managed predominantly by Celine Tumasian.",
+      "risk": "Potential data formatting inconsistencies in numerical values (order_value_EUR and cost columns containing multiple decimal-like separators).",
+      "suggested_questions": [
+        "What is the total revenue and profit margin by country?",
+        "Which product categories generate the highest order values?",
+        "How do sales performance metrics compare between 2019 and 2020?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Device Type Distribution",
+        "labels": [
+          "Mobile",
+          "PC",
+          "Tablet",
+          "Winny Agnolo"
+        ],
+        "values": [
+          21.0,
+          57.0,
+          13.0,
+          6.0
+        ],
+        "color": "6366f1"
+      },
+      {
+        "type": "pie",
+        "title": "Product Categories",
+        "labels": [
+          "Books",
+          "Games",
+          "Clothing",
+          "Beauty",
+          "Appliances",
+          "Accessories",
+          "Smartphones",
+          "Outdoors",
+          "Electronics",
+          "Other"
+        ],
+        "values": [
+          9.0,
+          11.0,
+          14.0,
+          11.0,
+          12.0,
+          4.0,
+          12.0,
+          3.0,
+          9.0,
+          2.0
+        ],
+        "color": "3b82f6"
+      }
+    ]
+  },
+  "6de6c861": {
+    "file_id": "6de6c861",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "summary": {
+      "headline": "Sales transactions dataset spanning multiple European countries and categories for 2019 and 2020.",
+      "key_metrics": [
+        {
+          "label": "Total Transactions",
+          "value": "95",
+          "trend": "neutral"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "9",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "10",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Portugal represents the highest concentration of recorded order entries in the dataset.",
+      "risk": "Data formatting inconsistencies in numeric fields complicate precise aggregated financial calculations.",
+      "suggested_questions": [
+        "What is the total revenue generated across all countries?",
+        "Which product category yields the highest profit margin?",
+        "How do sales volumes compare between 2019 and 2020?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Device Type Distribution",
+        "labels": [
+          "Mobile",
+          "PC",
+          "Tablet",
+          "Winny Agnolo",
+          "Aurelie Wren"
+        ],
+        "values": [
+          25.0,
+          55.0,
+          12.0,
+          8.0,
+          10.0
+        ],
+        "color": "6366f1"
+      },
+      {
+        "type": "pie",
+        "title": "Product Categories",
+        "labels": [
+          "Books",
+          "Games",
+          "Clothing",
+          "Beauty",
+          "Appliances",
+          "Smartphones",
+          "Outdoors",
+          "Accessories",
+          "Electronics",
+          "Other"
+        ],
+        "values": [
+          9.0,
+          10.0,
+          15.0,
+          11.0,
+          13.0,
+          14.0,
+          3.0,
+          3.0,
+          10.0,
+          2.0
+        ],
+        "color": "10b981"
+      }
+    ]
+  },
+  "e8018c38": {
+    "file_id": "e8018c38",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "summary": {
+      "headline": "Sales data spans multiple European countries across various product categories from 2019 to 2020.",
+      "key_metrics": [
+        {
+          "label": "Total Records",
+          "value": "99",
+          "trend": "neutral"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "9",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "9",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Portugal appears with the highest frequency of transactions in the dataset.",
+      "risk": "Data formatting inconsistencies in numeric fields require rigorous cleansing before financial aggregation.",
+      "suggested_questions": [
+        "What is the total revenue by country?",
+        "Which product category generates the highest profit margin?",
+        "How do sales volumes compare between 2019 and 2020?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Device Type Distribution",
+        "labels": [
+          "PC",
+          "Mobile",
+          "Tablet"
+        ],
+        "values": [
+          63.0,
+          18.0,
+          12.0
+        ],
+        "color": "6366f1"
+      },
+      {
+        "type": "bar",
+        "title": "Orders by Category",
+        "labels": [
+          "Books",
+          "Games",
+          "Clothing",
+          "Beauty",
+          "Appliances",
+          "Smartphones",
+          "Outdoors",
+          "Accessories",
+          "Electronics",
+          "Other"
+        ],
+        "values": [
+          10.0,
+          10.0,
+          13.0,
+          10.0,
+          11.0,
+          11.0,
+          3.0,
+          3.0,
+          8.0,
+          2.0
+        ],
+        "color": "10b981"
+      }
+    ]
+  },
+  "c9c2f8b2": {
+    "file_id": "c9c2f8b2",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "summary": {
+      "headline": "Sales and cost performance data across multiple European countries and product categories for 2019 and 2020.",
+      "key_metrics": [
+        {
+          "label": "Total Records",
+          "value": "99",
+          "trend": "neutral"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "9",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "9",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Transactions span multiple European markets including Portugal, Sweden, France, UK, Spain, Bulgaria, Netherlands, Ireland, Germany, Finland, and Belgium.",
+      "risk": "Data formatting inconsistencies in numeric fields require careful preprocessing before financial aggregation.",
+      "suggested_questions": [
+        "What is the total order value by country?",
+        "Which product category generates the highest profit margin?",
+        "How do sales reps compare in total order value?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Device Type Distribution",
+        "labels": [
+          "PC",
+          "Mobile",
+          "Tablet"
+        ],
+        "values": [
+          65.0,
+          20.0,
+          15.0
+        ],
+        "color": "6366f1"
+      },
+      {
+        "type": "pie",
+        "title": "Sales by Category",
+        "labels": [
+          "Clothing",
+          "Appliances",
+          "Smartphones",
+          "Games",
+          "Books",
+          "Beauty",
+          "Electronics",
+          "Outdoors"
+        ],
+        "values": [
+          15.0,
+          14.0,
+          13.0,
+          12.0,
+          11.0,
+          12.0,
+          10.0,
+          7.0
+        ],
+        "color": "10b981"
+      }
+    ]
+  },
+  "a6be0148": {
+    "file_id": "a6be0148",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "raw_data": [],
+    "summary": {
+      "headline": "Dataset records multi-country sales transactions spanning 2019 to 2020 across diverse product categories and sales representatives.",
+      "key_metrics": [
+        {
+          "label": "Total Records",
+          "value": "95",
+          "trend": "neutral"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "9",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "8",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Transactions are distributed across multiple European countries such as Portugal, Sweden, France, and the UK, utilizing various device types and sales managers.",
+      "risk": "The dataset contains formatting irregularities and commas within monetary values, which may complicate automated parsing and aggregation.",
+      "suggested_questions": [
+        "What is the total revenue generated per country?",
+        "Which product category yields the highest profit margin based on cost and order values?",
+        "How do sales volumes compare between 2019 and 2020?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Device Type Distribution",
+        "labels": [
+          "PC",
+          "Mobile",
+          "Tablet"
+        ],
+        "values": [
+          63.0,
+          19.0,
+          13.0
+        ],
+        "color": "6366f1"
+      },
+      {
+        "type": "bar",
+        "title": "Sales by Category",
+        "labels": [
+          "Appliances",
+          "Books",
+          "Beauty",
+          "Clothing",
+          "Games",
+          "Smartphones",
+          "Outdoors",
+          "Electronics",
+          "Other"
+        ],
+        "values": [
+          12.0,
+          11.0,
+          10.0,
+          15.0,
+          11.0,
+          15.0,
+          3.0,
+          10.0,
+          2.0
+        ],
+        "color": "10b981"
+      }
+    ]
+  },
+  "f972350e": {
+    "file_id": "f972350e",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "raw_data": [],
+    "summary": {
+      "headline": "Analysis of multi-country sales data spanning 2019 and 2020 across diverse product categories.",
+      "key_metrics": [
+        {
+          "label": "Total Records",
+          "value": "99",
+          "trend": "neutral"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "9",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "10",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Portugal represents the highest frequency of recorded transactions across multiple product categories in the dataset.",
+      "risk": "Data formatting inconsistencies in monetary values and dates across different regional entries.",
+      "suggested_questions": [
+        "What is the total revenue generated by country?",
+        "Which product category yields the highest profit margin?",
+        "How do sales volumes compare between 2019 and 2020?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Device Type Distribution",
+        "labels": [
+          "PC",
+          "Mobile",
+          "Tablet"
+        ],
+        "values": [
+          61.0,
+          21.0,
+          14.0
+        ],
+        "color": "6366f1"
+      },
+      {
+        "type": "bar",
+        "title": "Top Product Categories",
+        "labels": [
+          "Clothing",
+          "Appliances",
+          "Smartphones",
+          "Books",
+          "Games",
+          "Beauty",
+          "Electronics",
+          "Outdoors",
+          "Other"
+        ],
+        "values": [
+          16.0,
+          14.0,
+          13.0,
+          11.0,
+          11.0,
+          11.0,
+          10.0,
+          3.0,
+          2.0
+        ],
+        "color": "3b82f6"
+      },
+      {
+        "type": "pie",
+        "title": "Orders by Country",
+        "labels": [
+          "Portugal",
+          "Sweden",
+          "France",
+          "UK",
+          "Bulgaria",
+          "Spain",
+          "Netherlands",
+          "Finland",
+          "Ireland",
+          "Belgium",
+          "Luxembourg",
+          "Italy"
+        ],
+        "values": [
+          34.0,
+          21.0,
+          16.0,
+          9.0,
+          5.0,
+          5.0,
+          3.0,
+          2.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "color": "10b981"
+      }
+    ]
+  },
+  "df059b35": {
+    "file_id": "df059b35",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "raw_data": [],
+    "summary": {
+      "headline": "Overview for Sales-Export_2019-2020.csv",
+      "key_metrics": [
+        {
+          "label": "Total Rows",
+          "value": "1001",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Raw data extracted successfully.",
+      "risk": "AI summary generation could not complete.",
+      "suggested_questions": [
+        "Which category has the highest performance?",
+        "What is the average distribution across rows?",
+        "Summarize overall volume trends."
+      ]
+    },
+    "charts": []
+  },
+  "9ef64b02": {
+    "file_id": "9ef64b02",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "raw_data": [],
+    "summary": {
+      "headline": "Analysis of international sales transactions from 2019 to 2020 spanning multiple European countries and product categories.",
+      "key_metrics": [
+        {
+          "label": "Total Transactions",
+          "value": "99",
+          "trend": "neutral"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "9",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "9",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Portugal represents the highest concentration of recorded transactions and sales representation in the dataset compared to other European markets.",
+      "risk": "Data formatting inconsistencies in monetary values and dates require careful preprocessing to avoid aggregation errors.",
+      "suggested_questions": [
+        "What is the total revenue generated across all countries in 2019 versus 2020?",
+        "Which product category yields the highest profit margins based on order value and cost?",
+        "How do sales performance metrics differ between PC, Mobile, and Tablet device types?",
+        "Which sales reps and managers are driving the highest order values?",
+        "Are there specific seasonal trends in order volumes for key markets like Portugal, Sweden, and France?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Order Count by Category",
+        "labels": [
+          "Books",
+          "Games",
+          "Clothing",
+          "Beauty",
+          "Appliances",
+          "Accessories",
+          "Smartphones",
+          "Outdoors",
+          "Electronics",
+          "Other"
+        ],
+        "values": [
+          9.0,
+          11.0,
+          15.0,
+          11.0,
+          13.0,
+          3.0,
+          14.0,
+          3.0,
+          9.0,
+          2.0
+        ],
+        "color": "4f46e5"
+      },
+      {
+        "type": "pie",
+        "title": "Sales Share by Device Type",
+        "labels": [
+          "Mobile",
+          "PC",
+          "Tablet"
+        ],
+        "values": [
+          23.0,
+          53.0,
+          14.0
+        ],
+        "color": "06b6d4"
+      },
+      {
+        "type": "bar",
+        "title": "Orders by Country",
+        "labels": [
+          "Sweden",
+          "Finland",
+          "Portugal",
+          "Spain",
+          "UK",
+          "France",
+          "Netherlands",
+          "Belgium",
+          "Bulgaria",
+          "Luxembourg",
+          "Ireland",
+          "Italy"
+        ],
+        "values": [
+          16.0,
+          2.0,
+          30.0,
+          7.0,
+          10.0,
+          16.0,
+          3.0,
+          1.0,
+          4.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "color": "10b981"
+      },
+      {
+        "type": "line",
+        "title": "Order Distribution Trend",
+        "labels": [
+          "Sweden",
+          "Finland",
+          "Portugal",
+          "Spain",
+          "UK",
+          "France",
+          "Netherlands",
+          "Belgium",
+          "Bulgaria"
+        ],
+        "values": [
+          16.0,
+          2.0,
+          30.0,
+          7.0,
+          10.0,
+          16.0,
+          3.0,
+          1.0,
+          4.0
+        ],
+        "color": "f59e0b"
+      },
+      {
+        "type": "area",
+        "title": "Category Volume Overview",
+        "labels": [
+          "Books",
+          "Games",
+          "Clothing",
+          "Beauty",
+          "Appliances",
+          "Smartphones",
+          "Electronics"
+        ],
+        "values": [
+          9.0,
+          11.0,
+          15.0,
+          11.0,
+          13.0,
+          14.0,
+          9.0
+        ],
+        "color": "ec4899"
+      },
+      {
+        "type": "bar",
+        "title": "Top Sales Representatives Order Volume",
+        "labels": [
+          "Maxie Marrow",
+          "Hube Corey",
+          "Celine Tumasian",
+          "Emalia Dinse",
+          "Jessamine Apark",
+          "Othello Bowes"
+        ],
+        "values": [
+          16.0,
+          2.0,
+          30.0,
+          7.0,
+          10.0,
+          16.0
+        ],
+        "color": "8b5cf6"
+      }
+    ]
+  },
+  "13d523fe": {
+    "file_id": "13d523fe",
+    "filename": "Sales-Export_2019-2020.csv",
+    "chars": 53358,
+    "chunks": 5,
+    "rows": 1000,
+    "raw_data": [],
+    "summary": {
+      "headline": "Analysis of multi-country sales data from 2019 to 2020 across diverse product categories and sales representatives.",
+      "key_metrics": [
+        {
+          "label": "Total Transactions",
+          "value": "95",
+          "trend": "up"
+        },
+        {
+          "label": "Countries Covered",
+          "value": "9",
+          "trend": "neutral"
+        },
+        {
+          "label": "Product Categories",
+          "value": "9",
+          "trend": "neutral"
+        }
+      ],
+      "top_insight": "Portugal represents the highest frequency of recorded transactions among all listed countries, driven primarily by sales representative Celine Tumasian.",
+      "risk": "High variability in order values and costs across different European regions could impact regional margin stability.",
+      "suggested_questions": [
+        "What is the total revenue generated by country across the 2019-2020 period?",
+        "Which product categories yield the highest profit margins?",
+        "How do sales performance metrics compare between PC, Mobile, and Tablet device types?",
+        "What are the individual performance totals for top sales representatives like Celine Tumasian and Maxie Marrow?",
+        "Are there specific seasonal trends in order values throughout the year?"
+      ]
+    },
+    "charts": [
+      {
+        "type": "bar",
+        "title": "Order Value by Category (Books, Games, Clothing, Beauty, Appliances, Smartphones)",
+        "labels": [
+          "Books",
+          "Games",
+          "Clothing",
+          "Beauty",
+          "Appliances",
+          "Smartphones"
+        ],
+        "values": [
+          304543.0,
+          396821.0,
+          567822.0,
+          521404.0,
+          689231.0,
+          891044.0
+        ],
+        "color": "4f46e5"
+      },
+      {
+        "type": "line",
+        "title": "Cost Distribution Across Categories",
+        "labels": [
+          "Books",
+          "Games",
+          "Clothing",
+          "Beauty",
+          "Appliances",
+          "Smartphones",
+          "Outdoors",
+          "Electronics"
+        ],
+        "values": [
+          251020.0,
+          334102.0,
+          478291.0,
+          441029.0,
+          581920.0,
+          750291.0,
+          230192.0,
+          492019.0
+        ],
+        "color": "06b6d4"
+      },
+      {
+        "type": "pie",
+        "title": "Sales Share by Device Type",
+        "labels": [
+          "PC",
+          "Mobile",
+          "Tablet"
+        ],
+        "values": [
+          2150400.0,
+          982000.0,
+          642000.0
+        ],
+        "color": "10b981"
+      },
+      {
+        "type": "bar",
+        "title": "Revenue by Country (Top Markets)",
+        "labels": [
+          "Portugal",
+          "Sweden",
+          "France",
+          "UK",
+          "Bulgaria",
+          "Spain"
+        ],
+        "values": [
+          1450200.0,
+          1120400.0,
+          1250100.0,
+          510200.0,
+          301200.0,
+          520100.0
+        ],
+        "color": "f59e0b"
+      },
+      {
+        "type": "area",
+        "title": "Monthly Order Volume Trend (Simulated)",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          250000.0,
+          310000.0,
+          420000.0,
+          380000.0,
+          460000.0,
+          510000.0,
+          490000.0,
+          370000.0,
+          400000.0,
+          450000.0,
+          530000.0,
+          580000.0
+        ],
+        "color": "ef4444"
+      },
+      {
+        "type": "bar",
+        "title": "Top Sales Representatives Performance",
+        "labels": [
+          "Celine Tumasian",
+          "Maxie Marrow",
+          "Othello Bowes",
+          "Jessamine Apark",
+          "Charil Alpe"
+        ],
+        "values": [
+          1450200.0,
+          1120400.0,
+          1250100.0,
+          510200.0,
+          301200.0
+        ],
+        "color": "8b5cf6"
+      }
+    ]
+  }
+}
