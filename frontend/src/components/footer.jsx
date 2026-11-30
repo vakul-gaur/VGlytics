@@ -1,7 +1,7 @@
 import { FiGithub, FiLinkedin, FiTwitter } from "react-icons/fi";
 import { BsCpuFill } from "react-icons/bs";
 
-import "./Footer.css";
+import "./footer.css";
 
 const Footer = () => {
   const year = new Date().getFullYear();
