@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { FiMenu, FiX, FiArrowRight } from "react-icons/fi";
 
-import "./Navbar.css";
+import "./navbar.css";
 
 const navLinks = [
   { href: "#how-it-works", label: "How It Works" },
